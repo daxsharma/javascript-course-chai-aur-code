@@ -35,3 +35,37 @@ obj1 as well*/
 
 //------------------------------------------------------------------------------------
 //Arrays
+//can declare array in two ways 1st is:-
+// const myArr= [1,2,3,4,5]
+
+// //Second is 
+// const myArr2 = new Array(123,232,435,643);
+// // 0 based indexing
+// console.log(myArr[1]);
+
+//Methods of Array
+
+// const myArr= [1,2,3,4,5]
+
+// myArr.push(6);
+// console.log(myArr);
+
+// myArr.pop()
+// console.log(myArr);
+
+// myArr.unshift(9);
+// console.log(myArr);
+
+// myArr.shift(myArr);
+// console.log(myArr);
+
+// console.log(myArr.includes(2));
+
+// console.log(myArr.indexOf(2));
+
+// const newArr = myArr.join()
+// console.log(newArr);
+// console.log(typeof newArr);
+
+
+
