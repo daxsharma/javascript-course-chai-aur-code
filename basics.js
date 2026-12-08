@@ -66,6 +66,3 @@ obj1 as well*/
 // const newArr = myArr.join()
 // console.log(newArr);
 // console.log(typeof newArr);
-
-
-
